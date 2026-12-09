@@ -20,4 +20,4 @@ jobs:
       - name: ⤵️ Check out code from GitHub
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: 🚀 Run RHFest validation
-        uses: RotorHazard/rhfest-action@91a62367105fedf11ffa00cb126c57072977c06b # v3.2.3
+        uses: RotorHazard/rhfest-action@d4c698c095e92988efac768aebc6e5daa2876e94 # v3.3.0
