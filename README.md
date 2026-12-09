@@ -31,6 +31,7 @@ You need the following tools to get started:
 
 - [UV] - A python virtual environment/package manager
 - [Python] 3.11 (or higher) - The programming language
+- Python 3.12 for the native RHFest v4 hook (`uv python install 3.12`); Docker is no longer required for validation.
 
 ### Installation
 
