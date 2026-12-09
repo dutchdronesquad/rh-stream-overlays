@@ -28,7 +28,7 @@ The installable plugin lives under `custom_plugins/stream_overlays/`. The reposi
 ## Development Environment
 
 - Python: `>=3.11`
-- RHFest hook: Python 3.12, installed with `uv python install 3.12`
+- RHFest hook: Python 3.15, installed with `uv python install 3.15`
 - Python dependency manager: `uv`
 - Frontend package manager: `npm` using `frontend/package-lock.json`
 - Python lint/format hooks: `prek` plus `ruff`
@@ -96,10 +96,10 @@ Serve documentation locally:
 make serve
 ```
 
-Run RHFest validation from the repository root with uv (which provisions Python 3.12):
+Run RHFest validation from the repository root with uv (which provisions Python 3.15):
 
 ```bash
-uvx --python 3.12 rhfest@4.0.0
+uvx --python 3.15 rhfest@4.0.0
 ```
 
 ## Coding Conventions
