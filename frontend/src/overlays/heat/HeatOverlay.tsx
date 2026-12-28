@@ -49,10 +49,7 @@ function FrequencyBadge({
   frequencyData: NormalizedFrequencyData | null;
 }) {
   const fdata = frequencyData?.frequenciesByNode ?? {};
-  const raw = {
-    ...asRecord(fdata[String(nodeIndex)]),
-    ...asRecord(fdata[String(nodeIndex + 1)]),
-  };
+  const raw = asRecord(fdata[String(nodeIndex)]);
   const band = firstString(raw.band, raw.b, indexedValue(fdata.b, nodeIndex));
   const channel = firstNumber(raw.channel, raw.c, indexedValue(fdata.c, nodeIndex));
   const frequency = firstNumber(
